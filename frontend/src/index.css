@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Page background: light blue to purple gradient */
+html,
+body,
+#root,
+#root > div {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 50%, #e9d5ff 100%);
+}
+
+#root > div {
+  background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 50%, #e9d5ff 100%);
+}
+

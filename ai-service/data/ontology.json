@@ -1,0 +1,67 @@
+{
+  "JavaScript": {
+    "aliases": ["JS", "ECMAScript", "ECMAScript 6", "ES6"],
+    "prerequisites": []
+  },
+  "TypeScript": {
+    "aliases": ["TS"],
+    "prerequisites": ["JavaScript"]
+  },
+  "HTML": {
+    "aliases": ["HTML5"],
+    "prerequisites": []
+  },
+  "CSS": {
+    "aliases": ["CSS"],
+    "prerequisites": ["HTML"]
+  },
+  "Node.js": {
+    "aliases": ["Node", "NodeJS"],
+    "prerequisites": ["JavaScript"]
+  },
+  "Express": {
+    "aliases": ["Express.js", "ExpressJS"],
+    "prerequisites": ["Node.js"]
+  },
+  "Database Basics": {
+    "aliases": ["Database Basics", "Databases", "Database Design", "Indexing", "Schema Design"],
+    "prerequisites": []
+  },
+  "SQL": {
+    "aliases": ["PostgreSQL", "MySQL", "T-SQL", "SQL"],
+    "prerequisites": ["Database Basics"]
+  },
+  "MongoDB": {
+    "aliases": ["Mongo", "MongoDB"],
+    "prerequisites": ["Database Basics"]
+  },
+  "REST APIs": {
+    "aliases": ["REST", "REST API", "API", "Backend APIs"],
+    "prerequisites": ["Express", "MongoDB"]
+  },
+  "Authentication": {
+    "aliases": ["Auth", "JWT", "JSON Web Token", "OAuth"],
+    "prerequisites": ["REST APIs", "JavaScript"]
+  },
+  "React": {
+    "aliases": ["React.js", "ReactJS"],
+    "prerequisites": ["JavaScript", "HTML", "CSS"]
+  },
+  "Redux": {
+    "aliases": ["Redux Toolkit"],
+    "prerequisites": ["React"]
+  },
+  "Next.js": {
+    "aliases": ["Next", "Next.js", "NextJS"],
+    "prerequisites": ["React"]
+  },
+  "Testing": {
+    "aliases": ["Jest", "Unit Testing", "Testing", "RTL"],
+    "prerequisites": ["JavaScript"]
+  },
+  "Deployment": {
+    "aliases": ["CI/CD", "Docker", "Deployment", "Hosting"],
+    "prerequisites": ["Authentication", "Testing", "REST APIs"]
+  }
+}
+

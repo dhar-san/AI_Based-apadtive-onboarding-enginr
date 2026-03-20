@@ -1,0 +1,83 @@
+{
+  "JavaScript": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "https://www.youtube.com/watch?v=W6NZfCO5SIk",
+    "https://www.theodinproject.com/paths/full-stack-javascript"
+  ],
+  "TypeScript": [
+    "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "https://www.youtube.com/watch?v=BCg4U9FzW-0",
+    "https://www.udemy.com/course/understanding-typescript/"
+  ],
+  "HTML": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "https://www.youtube.com/watch?v=qz0aGYrrlhU",
+    "https://www.theodinproject.com/lessons/foundations-html-and-css"
+  ],
+  "CSS": [
+    "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+    "https://www.youtube.com/watch?v=yfoY53QXEnI",
+    "https://www.theodinproject.com/lessons/foundations-introduction-to-css"
+  ],
+  "Node.js": [
+    "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "https://www.youtube.com/watch?v=ENrzD9HAZK4",
+    "https://www.udemy.com/course/nodejs-the-complete-guide/"
+  ],
+  "Express": [
+    "https://expressjs.com/en/guide/routing.html",
+    "https://www.youtube.com/watch?v=Lqso3D7J6bY",
+    "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/"
+  ],
+  "Database Basics": [
+    "https://www.freecodecamp.org/news/sql-basics-for-beginners/",
+    "https://www.youtube.com/watch?v=HXVw0f3cB6w",
+    "https://cs50.harvard.edu/sql/"
+  ],
+  "SQL": [
+    "https://www.sqltutorial.org/",
+    "https://www.youtube.com/watch?v=7U5B8Qf3bGk",
+    "https://www.udemy.com/course/sql-for-data-analytics/"
+  ],
+  "MongoDB": [
+    "https://www.mongodb.com/docs/manual/",
+    "https://www.youtube.com/watch?v=2eP7d6V7kZ0",
+    "https://university.mongodb.com/"
+  ],
+  "REST APIs": [
+    "https://restfulapi.net/",
+    "https://www.youtube.com/watch?v=K5KJkE7uNfA",
+    "https://www.udemy.com/course/rest-api-node-js/"
+  ],
+  "Authentication": [
+    "https://auth0.com/learn/json-web-tokens/",
+    "https://www.youtube.com/watch?v=7pT8kYxG4uI",
+    "https://www.udemy.com/course/nodejs-authentication/"
+  ],
+  "React": [
+    "https://react.dev/learn",
+    "https://www.youtube.com/watch?v=Ke90Tje7VSU",
+    "https://www.theodinproject.com/paths/full-stack-javascript"
+  ],
+  "Redux": [
+    "https://redux.js.org/introduction/getting-started",
+    "https://www.youtube.com/watch?v=7H7fQY7G7jQ",
+    "https://redux-toolkit.js.org/usage/usage-guide"
+  ],
+  "Next.js": [
+    "https://nextjs.org/docs",
+    "https://www.youtube.com/watch?v=5Zr6uB8qQ0c",
+    "https://www.udemy.com/course/nextjs-react/"
+  ],
+  "Testing": [
+    "https://jestjs.io/docs/getting-started",
+    "https://www.youtube.com/watch?v=ES6p8VwJZbU",
+    "https://testing-library.com/docs/react-testing-library/intro/"
+  ],
+  "Deployment": [
+    "https://docs.github.com/en/pages",
+    "https://www.youtube.com/watch?v=8wQ0x0QZc2I",
+    "https://vercel.com/docs/concepts/deployments"
+  ]
+}
+
